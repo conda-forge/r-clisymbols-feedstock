@@ -3,7 +3,7 @@
 
 package:
   name: r-clisymbols
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0649f2ce39541820daee3ed408d765eddf83db5db639b493561f4e5fbf88efe0
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
